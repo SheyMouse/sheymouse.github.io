@@ -95,7 +95,7 @@ analytics:
 author:
   name             : *name
   avatar           : "/assets/images/crashbug_400x400.png" # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
-  bio              : "Software tester, entrepreneur, amateur photographer, blogger, dad, and frequent beer sampler."
+  bio              : "Software tester, entrepreneur, amateur photographer, blogger, dad, bad golfer, and frequent beer sampler."
   location         : "Cambridgeshire"
   email            :
   links:
