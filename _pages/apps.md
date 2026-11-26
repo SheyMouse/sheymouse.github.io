@@ -12,8 +12,10 @@ A showcase of applications I've designed and built as my skills have grown over 
 These run in a web browser.
 
 - **Magic Answer Ball** - A browser-based "ask anything" app that sends the user's question to the Claude API and shows the answer. Changing the system prompt changes the style of the answers. My first project integrating a large language model API. [Code](https://github.com/SheyMouse/prj01-magic-answer-ball)
-- **Picture Carousel** - A self-contained, single-file photo slideshow with no build step or server. It loads photos from a local folder (File System Access API) or a shared Google Drive folder (Drive API), with crossfades, auto-advance, swipe gestures and keyboard shortcuts. [Code](https://github.com/SheyMouse/pictureCarousel)
-- **Caesar Cipher (web)** - A browser-based encryption tool covering the full printable ASCII range, with no installation and no data sent anywhere. Developed through several versions, each with its own design theme. [Code](https://github.com/SheyMouse/CaesarCypherClaudeVibeHTML)
+- **Picture Carousel** - A self-contained, single-file photo slideshow with no build step or server. It loads photos from a local folder (File System Access API) or a shared Google Drive folder (Drive API), with crossfades, auto-advance, swipe gestures and keyboard shortcuts. [Code](https://github.com/SheyMouse/pictureCarousel)  
+  [Run app](https://sheymouse.github.io/pictureCarousel/picture-carousel.html){: .btn .btn--primary .btn--small}
+- **Caesar Cipher (web)** - A browser-based encryption tool covering the full printable ASCII range, with no installation and no data sent anywhere. Developed through several versions, each with its own design theme. [Code](https://github.com/SheyMouse/CaesarCypherClaudeVibeHTML)  
+  [Run app](https://sheymouse.github.io/CaesarCypherClaudeVibeHTML/caesar-cipher-04_webapp.html){: .btn .btn--primary .btn--small} Earlier versions: [v1](https://sheymouse.github.io/CaesarCypherClaudeVibeHTML/caesar-cipher-01.html), [v2](https://sheymouse.github.io/CaesarCypherClaudeVibeHTML/caesar-cipher-02.html), [v3](https://sheymouse.github.io/CaesarCypherClaudeVibeHTML/caesar-cipher-03_webapp.html)
 
 ## Python apps
 
