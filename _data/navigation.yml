@@ -8,6 +8,8 @@ main:
 #    url: /LeadershipThoughts/
   - title: "Portfolio"
     url: /portfolio/
+  - title: "Apps"
+    url: /apps/
   # - title: "Sitemap"
   #   url: /sitemap/
   - title: "About"
