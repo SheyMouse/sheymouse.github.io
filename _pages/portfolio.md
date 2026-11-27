@@ -2,7 +2,7 @@
 permalink: /portfolio/
 title: "My Portfolio"
 excerpt: "My portfolio of appearances, creations, etc."
-last_modified_at: 2022-06-30
+last_modified_at: 2026-11-27
 ---
 
 People who create things for a living often have a portfolio of things to show. In my experience, it's difficult for a tester who isn't automating apps, or in management to showcase their wares. This page is my attempt at highlighting what I'm working on outside of my 9 to 5 job.
@@ -16,10 +16,17 @@ Co-organiser of Secrets of the Startups
 
 ## Podcasts
 
-Testing Peers  -  The peers have been kind enough to invite me to appear on multiple episodes  
-    - [Episode 17](https://testingpeers.com/?p=562) RiskStorming Santa's 2020  
-    - [Episode 45](https://testingpeers.com/?p=1437) Christmas Dinner MVP  
+Testing Peers  -  The peers have been kind enough to have me as a semi-regular guest  
+    - [Episode 124](https://testingpeers.com/?p=8550) Transformations  
+    - [Episode 83](https://testingpeers.com/?p=6806) Delegation  
+    - [Episode 79](https://testingpeers.com/?p=6363) Quality Shift  
+    - [Episode 77](https://testingpeers.com/?p=6013) Testing Leadership  
+    - [Episode 63](https://testingpeers.com/?p=3345) Hybrid Working  
+    - [Episode 62](https://testingpeers.com/?p=3181) Communication  
+    - [Episode 60](https://testingpeers.com/?p=2969) How Testing Impacts Business Goals  
     - [Episode 58](https://testingpeers.com/?p=2682) #MakeATester Update  
+    - [Episode 45](https://testingpeers.com/?p=1437) Christmas Dinner MVP  
+    - [Episode 17](https://testingpeers.com/?p=562) RiskStorming Santa's 2020  
 TestSphere Roulette Ep1 - [LINK](https://podcasts.apple.com/gb/podcast/testsphere-roulette-episode-1-chris-armstrong-rachel/id1046372364?i=1000526209849)  
 TestBash MoT Podcast - [LINK](https://www.ministryoftesting.com/dojo/lessons/mot-podcast-adam-meets-lindsay-strydom-shey-crompton) Podcast recorded as part of TestBash 2020. Talking about leadership, coaching, and mentoring  
 Tester's Island Discs Ep10 - [LINK](https://www.ministryoftesting.com/dojo/lessons/testers-island-discs-ep-10-shey-crompton)  
