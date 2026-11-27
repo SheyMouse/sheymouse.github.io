@@ -28,6 +28,7 @@ Tester's Island Discs Ep10 - [LINK](https://www.ministryoftesting.com/dojo/lesso
 
 ## Conference talks & workshops
 
+Nordic Testing Days Online (2021) - [Leadership: A Parental Handbook](https://www.youtube.com/watch?v=HqhbmaC7Nmg&list=PLF_V0R0nbO9wh5zJSSU3cyrFwk3ft1E03&index=2)  
 EuroSTAR Testing Voices (2021) - [Different Teams, Different Perspectives](https://huddle.eurostarsoftwaretesting.com/resources/people-skills/different-teams-different-testers/?utm_source=twitter&utm_medium=social&utm_campaign=testingvoices) Panel exploring how different testers work in different environments.  
 TestBash Home (2020) - [Leadership Panel](https://www.ministryoftesting.com/dojo/series/testbash-home/lessons/testbash-panel-leadership)  
 Nordic Testing Days (2019)  - Joint workshop with Nicola Sedgwick. Topic: How do you mentor skills that you just "do"  
