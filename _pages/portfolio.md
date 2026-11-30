@@ -48,7 +48,7 @@ Caesar Cipher variations in Python with TkInter - [https://github.com/SheyMouse/
 
 ## TestBash 99 Second Talks
 
-Please note: you will need at minimum a free membership to the Ministry of Testing to view these.  I
+Please note: you will need at minimum a free membership to the Ministry of Testing to view these.
 
 TestBash Home (2020) - Link unavailable  
 TestBash Brighton (2017) @ 21:20 - ["I don't know, and I'm OK with that. BE EXCELLENT TO EACH OTHER"](https://www.ministryoftesting.com/dojo/series/99-second-talks-from-testbash/lessons/99-second-talks-testbash-brighton-2017)  
