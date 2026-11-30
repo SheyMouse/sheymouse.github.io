@@ -2,10 +2,10 @@
 permalink: /portfolio/
 title: "My Portfolio"
 excerpt: "My portfolio of appearances, creations, etc."
-last_modified_at: 2026-11-27
+last_modified_at: 2026-11-30
 ---
 
-People who create things for a living often have a portfolio of things to show. In my experience, it's difficult for a tester who isn't automating apps, or in management to showcase their wares. This page is my attempt at highlighting what I'm working on outside of my 9 to 5 job.
+Testing doesn't leave much of a portfolio behind. This page gathers what I do outside the day job: speaking, podcasting, running meetups, and tinkering with code.
 
 
 ## Podcasts
