@@ -12,6 +12,7 @@ excerpt: "Hello, and welcome to my blog site.<br> Choose a section above to see 
 feature_row:
   - image_path: /assets/images/advent-of-cyber-2026.svg
     alt: "Advent of Cyber 2026"
+    image_caption: Image credit [TryHackMe](https://tryhackme.com)
     title: "Advent of Cyber 2026"
     excerpt: "<i>Published: 01/12/2026</i><br>My favourite free cyber security event is back for another year"
     url: "/musings/2026-12-01-advent-of-cyber-2026/"

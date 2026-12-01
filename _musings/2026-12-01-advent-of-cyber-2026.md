@@ -1,10 +1,22 @@
 ---
-layout: collection
+layout: single
 title:  "TryHackMe Advent of Cyber 2026"
 excerpt: "My favourite free cyber security event is back for another year"
 show_date: true
 read_time: true
 date:   2026-12-01
+header:
+  overlay_image: /assets/images/advent-of-cyber-2026.svg
+  overlay_filter: 0.4
+  teaser: /assets/images/advent-of-cyber-2026.svg
+  caption: "Image credit: [TryHackMe](https://tryhackme.com)"
+  actions:
+    - label: "Join Advent of Cyber 2026"
+      url: "https://tryhackme.com/adventofcyber26"
+tags:
+  - TryHackMe
+  - Advent of Cyber
+  - Cyber security
 ---
 
 When I first started studying cyber security I didn't know where to start. There were courses galore, usually out of my price range, or they just didn't seem like fun. I stumbled across TryHackMe through a post on Twitter (or X, as it is these days), and I've been dipping in and out ever since. If you are interested in cyber security, and want easy to follow exercises and games, [start your journey on TryHackMe](https://tryhackme.com). 
