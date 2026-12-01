@@ -1,5 +1,5 @@
 ---
-layout: collection
+layout: single
 title:  "Blogs to See out 2020"
 excerpt: "Blog posts to read before 2020 ends"
 show_date: true

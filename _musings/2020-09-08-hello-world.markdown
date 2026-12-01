@@ -1,5 +1,5 @@
 ---
-layout: collection
+layout: single
 title:  "Hello, world!"
 excerpt: "Welcome to the new blog space"
 show_date: true
