@@ -10,6 +10,13 @@ header:
 title: "Welcome to Shey's Blog Emporium"
 excerpt: "Hello, and welcome to my blog site.<br> Choose a section above to see posts on a topic,<br>or click below to read the latest post."
 feature_row:
+  - image_path: /assets/images/advent-of-cyber-2026.svg
+    alt: "Advent of Cyber 2026"
+    title: "Advent of Cyber 2026"
+    excerpt: "<i>Published: 01/12/2026</i><br>My favourite free cyber security event is back for another year"
+    url: "/musings/2026-12-01-advent-of-cyber-2026/"
+    btn_class: "btn--primary"
+    btn_label: "Read more..."
   - image_path: /assets/images/possessed-photography-5Fft-mck9gk-unsplash.jpg
     alt: "Blog review"
     image_caption: Photo credit [Unsplash/Possessed Photography](https://unsplash.com/photos/5Fft-mck9gk)
